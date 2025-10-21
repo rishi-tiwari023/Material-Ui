@@ -1,0 +1,15 @@
+{
+  "short_name": "Portfolio",
+  "name": "Portfolio Demo",
+  "icons": [
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
